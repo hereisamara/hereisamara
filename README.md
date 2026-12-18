@@ -33,6 +33,7 @@ I'm drawn to the intersection of **science, technology, nature, and human experi
 
 ### 📫 Let's Connect!
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-4A7C59?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amaraishere.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hereisamara)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khin-eaindray-htun/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@khineaindrayhtun)
